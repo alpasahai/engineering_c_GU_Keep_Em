@@ -1,0 +1,17 @@
+What functions do I need:
+INTRO FUNCTIONS
+> print_with dots
+> generate_random_cards
+> dealing_random_cards
+> introduction_function
+
+GAME FUNCTIONS
+> remove_player
+> quit_game
+> predictions
+> displaying_players_and_credits
+
+FINAL FUNCTIONS
+> determine_winner
+> deduct_credits_from_losers
+> ending_game
